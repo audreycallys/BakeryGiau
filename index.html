@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>BakeryGiau</title>
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@3.0.0/dist/iconify-icon.min.js"></script>
+  </head>
+
+  <body>
+    <nav class="flex justify-between items-center px-10 relative z-50">
+      <a href=""
+        ><img class="w-25 h-25" src="public/bakerygiau.svg" alt="Logo"
+      /></a>
+      <div
+        class="flex gap-25 bg-[#3E000D] text-white px-5 py-2 rounded-full font-bold"
+      >
+        <a href="">Beranda</a>
+        <a href="">Tentang</a>
+        <a href="">Menu</a>
+        <a href="">Download</a>
+      </div>
+      <div class="flex gap-2">
+        <a
+          class="flex bg-[#3E000D] text-white px-8 py-2 rounded-xl font-bold"
+          href="/login.html"
+          >Sign In</a
+        >
+        <a
+          class="flex bg-[#3E000D] text-white px-8 py-2 rounded-xl font-bold"
+          href="/register.html"
+          >Sign Up</a
+        >
+      </div>
+    </nav>
+
+    <main class="flex items-center">
+      <div class="block">
+        <div
+          class="rounded-full border-15 border-[#741227] w-fit relative -top-50 -left-50"
+        >
+          <img
+            class="rounded-full w-200 bg-bottom"
+            src="public/roti.png"
+            alt="Roti"
+          />
+        </div>
+      </div>
+      <div class="block w-1/2">
+        <p class="text-[#741227] text-7xl font-bold mb-5 w-130">
+          Nikmati Kelezatan di Setiap Gigitan
+        </p>
+        <p class="text-[#3E000D] text-2xl mb-5 w-125">
+          Dibuat dari bahan berkualitas dan dipanggang setiap hari untuk menjaga
+          rasa dan kesegarannya. Pesan dengan mudah dan nikmati roti favorit
+          Anda kapan saja.
+        </p>
+        <div>
+          <div class="flex gap-35 text-[#741227] text-2xl text-center">
+            <p>30+</p>
+            <p>100%</p>
+            <p>5+</p>
+          </div>
+          <div class="flex gap-20 text-xl text-center mb-20">
+            <p>Menu</p>
+            <p>Harga Terjangkau</p>
+            <p>Diskon</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <main
+      class="bg-[url('public/background.png')] bg-no-repeat bg-cover flex justify-evenly p-10"
+    >
+      <div
+        class="bg-white w-65 h-65 rounded-tr-3xl rounded-bl-3xl flex flex-col justify-center items-center text-center p-5"
+      >
+        <img src="public/Icon/phone.svg" alt="" />
+        <p class="font-bold text-[18px] mt-5 text-[#3E000D]">
+          Pesan Online Mudah
+        </p>
+        <p class="text-[14px] m-1">
+          Nikmati kemudahan memesan roti favorit Anda hanya dalam beberapa klik
+        </p>
+      </div>
+      <div
+        class="bg-white w-65 h-65 rounded-tr-3xl rounded-bl-3xl flex flex-col justify-center items-center text-center p-5"
+      >
+        <img src="public/Icon/car.svg" alt="" />
+        <p class="font-bold text-[18px] mt-2 text-[#3E000D]">
+          Jaminan Pengiriman Cepat
+        </p>
+        <p class="text-[14px] m-1">
+          Kami memastikan setiap pesanan dikirim tepat waktu dengan kualitas
+          terbaik
+        </p>
+      </div>
+      <div
+        class="bg-white w-65 h-65 rounded-tr-3xl rounded-bl-3xl flex flex-col justify-center items-center text-center p-5"
+      >
+        <img src="public/Icon/bread.svg" alt="" />
+        <p class="font-bold text-[18px] mt-4 text-[#3E000D]">
+          Citra Rasa Lezat
+        </p>
+        <p class="text-[14px] m-1">
+          Setiap gigitan menghadirkan rasa lembut dan nikmat yang cocok untuk
+          dinikmati kapan saja
+        </p>
+      </div>
+    </main>
+
+    <main class="p-10 h-175 px-25">
+      <div class="flex justify-between mb-5 mt-15">
+        <div>
+          <p class="text-[#3E000D] text-4xl mb-2 font-bold">Menu Terlaris</p>
+        </div>
+        <div class="flex gap-5">
+          <button
+            class="filter-btn bg-[#3E000D] w-30 rounded-full font-bold text-white"
+            data-filter="all"
+          >
+            All
+          </button>
+          <button
+            class="filter-btn bg-[#F0F0F0] w-30 rounded-full font-bold"
+            data-filter="sweet"
+          >
+            Sweet
+          </button>
+
+          <button
+            class="filter-btn bg-[#F0F0F0] w-30 rounded-full font-bold"
+            data-filter="best"
+          >
+            Best Seller
+          </button>
+
+          <button
+            class="filter-btn bg-[#F0F0F0] w-30 rounded-full font-bold"
+            data-filter="savory"
+          >
+            Savory
+          </button>
+
+          <button
+            class="filter-btn bg-[#F0F0F0] w-30 rounded-full font-bold"
+            data-filter="premium"
+          >
+            Premium
+          </button>
+        </div>
+      </div>
+      <div class="flex gap-25 justify-center flex-wrap" id="product-list">
+        <div class="w-60 product" data-category="best">
+          <div
+            class="bg-[#FFECD1] w-full h-70 rounded-2xl shadow-[0px_4px_10px_0px_rgba(0,_0,_0,_0.1)] relative top-30"
+          ></div>
+          <div
+            class="relative -top-65 flex flex-col justify-center items-center text-center"
+          >
+            <img
+              class="w-45 h-45 object-cover"
+              src="public/Roti/sosis.png"
+              alt=""
+            />
+            <p class="font-bold text-[25px]">Roti Sosis</p>
+            <p class="text-[15px] w-50">
+              Roti lembut dengan isian sosis gurih yang nikmat di setiap
+              gigitan.
+            </p>
+            <p class="font-bold text-[20px] text-[#741227] my-2">Rp25.000</p>
+            <button
+              class="bg-[#741227] font-bold text-white rounded-full px-3 py-2"
+            >
+              Beli Sekarang
+            </button>
+          </div>
+        </div>
+
+        <div class="w-60 product" data-category="sweet">
+          <div
+            class="bg-[#FFECD1] w-full h-70 rounded-2xl shadow-[0px_4px_10px_0px_rgba(0,_0,_0,_0.1)] relative top-30"
+          ></div>
+          <div
+            class="relative -top-65 flex flex-col justify-center items-center text-center"
+          >
+            <img
+              class="w-45 h-45 object-cover"
+              src="public/Roti/cokelat.png"
+              alt=""
+            />
+            <p class="font-bold text-[25px]">Roti Cokelat</p>
+            <p class="text-[15px] w-50">
+              Topping mesis dan isian coklat melimpah.
+            </p>
+            <p class="font-bold text-[20px] text-[#741227] my-2">Rp25.000</p>
+            <button
+              class="bg-[#741227] font-bold text-white rounded-full px-3 py-2"
+            >
+              Beli Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Roti Abon -->
+        <div class="w-60 product" data-category="savory">
+          <div
+            class="bg-[#FFECD1] w-full h-70 rounded-2xl shadow-[0px_4px_10px_0px_rgba(0,_0,_0,_0.1)] relative top-30"
+          ></div>
+          <div
+            class="relative -top-65 flex flex-col justify-center items-center text-center"
+          >
+            <img
+              class="w-45 h-45 object-cover"
+              src="public/Roti/abon.png"
+              alt=""
+            />
+            <p class="font-bold text-[25px]">Roti Abon</p>
+            <p class="text-[15px] w-50">
+              Perpaduan roti lembut dengan topping abon gurih yang khas.
+            </p>
+            <p class="font-bold text-[20px] text-[#741227] my-2">Rp25.000</p>
+            <button
+              class="bg-[#741227] font-bold text-white rounded-full px-3 py-2"
+            >
+              Beli Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Croissant -->
+        <div class="w-60 product" data-category="premium">
+          <div
+            class="bg-[#FFECD1] w-full h-70 rounded-2xl shadow-[0px_4px_10px_0px_rgba(0,_0,_0,_0.1)] relative top-30"
+          ></div>
+          <div
+            class="relative -top-65 flex flex-col justify-center items-center text-center"
+          >
+            <img
+              class="w-75 h-45 object-cover"
+              src="public/Roti/croissant.png"
+              alt=""
+            />
+            <p class="font-bold text-[25px]">Croissant</p>
+            <p class="text-[15px] w-50">
+              Berlapis, renyah di luar dan lembut di dalam.
+            </p>
+            <p class="font-bold text-[20px] text-[#741227] my-2">Rp25.000</p>
+            <button
+              class="bg-[#741227] font-bold text-white rounded-full px-3 py-2"
+            >
+              Beli Sekarang
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <main class="bg-[#F7F7F7] text-center justify-evenly p-25">
+      <div>
+        <p class="text-[#3E000D] text-4xl mb-2 font-bold">BakeryGiau</p>
+        <p class="text-[20px]text-[#3E000D]">
+          Juga menyediakan fitur Pick Up. Anda bisa langsung mendatangi outlet
+          kami untuk mengambil pesanan!
+        </p>
+      </div>
+      <div class="flex justify-center gap-10 mt-10">
+        <div class="bg-[#FFECD1] w-90 h-60 rounded-2xl flex items-center p-12">
+          <img
+            class="w-25 h-25"
+            src="public/Icon/delivery.png"
+            alt="Delivery"
+          />
+          <div>
+            <p class="font-bold text-[20px] text-[#3E000D]">Delivery</p>
+            <p class="text-[15px] text-[#741227]">
+              Pesanan dikirim ke rumah/alamat tujuan
+            </p>
+          </div>
+        </div>
+        <div class="bg-[#741227] w-90 h-60 rounded-2xl flex items-center p-12">
+          <img class="w-25 h-25" src="public/Icon/bag.png" alt="PickUp" />
+          <div>
+            <p class="font-bold text-[20px] text-[#D7C2A5]">Pick Up</p>
+            <p class="text-[15px] text-[#FFECD1]">
+              Bisa datang dan langsung ambil pesanan ke outlet
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <main class="mt-15 mb-15 h-120">
+      <div
+        class="bg-[url('public/element.svg')] w-[90%] h-100 bg-no-repeat bg-cover mx-[5%] flex items-center justify-center gap-20"
+      >
+        <img class="w-50 rounded-lg" src="public/mobile.png" alt="" />
+        <p class="text-[#3E000D] text-[35px] w-120 text-center">
+          Download <b>BakeryGiau</b> di <b>Google Play</b> dan <b>App Store!</b>
+        </p>
+        <div>
+          <img class="w-50" src="public/appstore.png" alt="" />
+          <img class="w-50" src="public/googleplay.png" alt="" />
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-[#3E000D] flex justify-evenly py-15">
+      <div class="w-65">
+        <img class="w-30" src="public/bakerygiau.svg" alt="" />
+        <p class="text-white text-[18px] mt-2 mb-5">
+          Jl. Raya Bogor No.01 Kec. Sukmajaya, Kota Depok, Jawa Barat.
+        </p>
+        <div class="flex gap-2">
+          <div
+            class="w-10 h-10 bg-[#693D46] flex justify-center items-center rounded-full text-white"
+          >
+            <iconify-icon
+              icon="mdi:instagram"
+              width="24"
+              height="24"
+            ></iconify-icon>
+          </div>
+          <div
+            class="w-10 h-10 bg-[#693D46] flex justify-center items-center rounded-full text-white"
+          >
+            <iconify-icon
+              icon="ic:baseline-facebook"
+              width="24"
+              height="24"
+            ></iconify-icon>
+          </div>
+          <div
+            class="w-10 h-10 bg-[#693D46] flex justify-center items-center rounded-full text-white"
+          >
+            <iconify-icon
+              icon="mdi:google"
+              width="24"
+              height="24"
+            ></iconify-icon>
+          </div>
+        </div>
+      </div>
+      <div class="w-45 text-white">
+        <p class="font-bold text-[25px] mt-7 mb-4">About Us</p>
+        <ul>
+          <li>Home</li>
+          <li>Shopping</li>
+          <li>Order</li>
+          <li>Discount</li>
+          <li>Shopping Cart</li>
+          <li>Message</li>
+          <li>Profile</li>
+        </ul>
+      </div>
+      <div class="w-65 text-white">
+        <p class="font-bold text-[25px] mt-7 mb-4">Contact</p>
+        <div class="flex gap-3">
+          <iconify-icon
+            icon="ic:baseline-whatsapp"
+            width="24"
+            height="24"
+          ></iconify-icon>
+          <p>+62 098 7654 4321</p>
+        </div>
+        <div class="flex gap-5">
+          <iconify-icon
+            icon="simple-icons:gmail"
+            width="24"
+            height="24"
+          ></iconify-icon>
+          <p>bakerygiau@gmail.com</p>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

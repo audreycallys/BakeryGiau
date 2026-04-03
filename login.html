@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Login - BakeryGiau</title>
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@3.0.0/dist/iconify-icon.min.js"></script>
+  </head>
+
+  <body>
+    <div class="flex">
+      <a href="/index.html" class="absolute top-4 left-4">
+        <iconify-icon icon="formkit:left" width="45" height="45"></iconify-icon>
+      </a>
+
+      <div class="w-1/2 flex flex-col justify-center items-center">
+        <div class="mb-10 w-[350px]">
+          <p class="text-4xl font-bold text-[#3E000D]">Selamat Datang</p>
+          <p class="text-[#3E000D]">
+            Silakan sign in untuk melanjutkan dan nikmati layanan kami.
+          </p>
+        </div>
+
+        <div class="relative">
+          <iconify-icon
+            icon="iconamoon:profile"
+            width="30"
+            height="30"
+            class="absolute mt-2 ml-2"
+          ></iconify-icon>
+
+          <input
+            type="text"
+            placeholder="Username"
+            class="h-12 w-75 rounded-xl border-2 border-[#3E000D] mb-5 px-12"
+          />
+        </div>
+
+        <div class="relative">
+          <iconify-icon
+            icon="lucide:key-round"
+            width="30"
+            height="30"
+            class="absolute mt-2 ml-2"
+          ></iconify-icon>
+
+          <input
+            type="text"
+            placeholder="Password"
+            class="h-12 w-75 rounded-xl border-2 border-[#3E000D] mb-5 px-12"
+          />
+
+          <iconify-icon
+            icon="iconamoon:eye-off"
+            width="30"
+            height="30"
+            class="absolute mt-2 right-3"
+          ></iconify-icon>
+        </div>
+
+        <div class="mb-5">
+          <a class="text-[#3E000D] text-sm ml-50" href="">Lupa Password?</a>
+          <br />
+          <a class="text-[#3E000D] text-sm ml-50" href="/register.html"
+            >Buat Akun Baru</a
+          >
+        </div>
+
+        <button class="w-40 h-10 rounded-full bg-[#741227] text-[#FFECD1]">
+          Sign In
+        </button>
+
+        <div class="flex items-center justify-content gap-4 mt-4">
+          <div class="w-25 h-0.5 bg-gray-900"></div>
+          <span class="text-[#3E000D] font-bold">Or</span>
+          <div class="w-25 h-0.5 bg-gray-900"></div>
+        </div>
+
+        <div class="items-center justify-content gap-3 mt-4 flex">
+          <iconify-icon
+            icon="logos:facebook"
+            width="38"
+            height="38"
+          ></iconify-icon>
+          <iconify-icon
+            icon="material-icon-theme:google"
+            width="40"
+            height="40"
+          ></iconify-icon>
+          <iconify-icon
+            icon="ic:baseline-apple"
+            width="45"
+            height="45"
+          ></iconify-icon>
+        </div>
+      </div>
+
+      <div class="w-1/2 h-screen bg-[#FFECD1] flex justify-center items-center">
+        <img class="w-75" src="/public/bakerygiau.svg" />
+      </div>
+    </div>
+  </body>
+</html>
